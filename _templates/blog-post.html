@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- Copy to blog/your-post-slug/index.html and replace every {{placeholder}}.
+     This template is not included in the blog post list. -->
+<html lang="{{language}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{title}} | Jie Huang</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="https://jie-1203.github.io/blog/{{slug}}/">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png?v=20260521">
+  <script src="/assets/js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Merriweather:ital,wght@0,300;0,700;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/blog.css">
+</head>
+<body>
+  <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">
+    <i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i>
+  </button>
+  <main class="container blog-post-container">
+    <nav class="blog-nav" aria-label="Breadcrumb"><a href="/">Jie Huang</a> &nbsp;/&nbsp; <a href="/blog/">Blog</a></nav>
+    <article>
+      <header class="blog-post-header">
+        <time class="blog-date" datetime="{{date}}">{{display_date}}</time>
+        <h1>{{title}}</h1>
+        <p class="blog-post-byline">Jie Huang</p>
+        <!-- Optional cover: uncomment and fill in the image path and alt text.
+        <img class="blog-post-cover" src="/images/blog/your-cover.jpg" alt="Describe the cover image">
+        -->
+      </header>
+      <div class="blog-prose">
+        {{content}}
+      </div>
+    </article>
+    <p class="blog-post-back"><a href="/blog/">&larr; All posts</a></p>
+    <footer class="site-footer"><p><a href="/">Jie Huang</a> &middot; Blog</p></footer>
+  </main>
+</body>
+</html>

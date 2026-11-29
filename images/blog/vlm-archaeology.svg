@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">VLM 考古笔记</title>
+  <desc id="desc">三篇关于视觉语言模型的早期思考，收录于知乎。</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f1f6ff"/><stop offset="1" stop-color="#e7edf8"/></linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#paper)"/>
+  <path d="M0 452H960M0 480H960M0 508H960" stroke="#d5e0f1"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="64" y="150" fill="#527195" font-size="21" letter-spacing="3">VISION · LANGUAGE · THINKING</text>
+    <text x="60" y="238" fill="#16395e" font-size="90" font-weight="700" letter-spacing="-2">VLM</text>
+    <text x="64" y="324" fill="#16395e" font-size="61" font-weight="600">考古笔记</text>
+    <path d="M66 361H126" stroke="#d82644" stroke-width="5"/>
+    <text x="64" y="400" fill="#527195" font-size="24">三篇早期思考 · 知乎</text>
+  </g>
+  <g transform="translate(592 109)" fill="#fff" stroke="#c8d7e9" stroke-width="2">
+    <rect x="40" y="0" width="220" height="274" rx="14" transform="rotate(9 150 137)" fill="#dce8f7"/>
+    <rect x="21" y="24" width="220" height="274" rx="14" transform="rotate(3 131 161)" fill="#eef4fc"/>
+    <rect x="0" y="48" width="220" height="274" rx="14"/>
+    <g stroke="#a6bad5" stroke-width="7" stroke-linecap="round">
+      <path d="M30 214H175M30 239H158M30 264H137"/>
+    </g>
+    <rect x="29" y="79" width="162" height="102" rx="7" fill="#edf3fc" stroke="none"/>
+    <circle cx="68" cy="112" r="13" fill="#d3a854" stroke="none"/>
+    <path d="M40 163L82 125L113 151L145 118L181 163" fill="none" stroke="#5484b7" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+</svg>
