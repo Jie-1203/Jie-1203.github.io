@@ -28,7 +28,7 @@ Then open `http://127.0.0.1:8123/`.
 
 ## Blog
 
-See [docs/blog.md](docs/blog.md) for adding a dated post, cover image, and standalone article page. The homepage shows the latest two posts; `/blog/` lists all posts.
+See [docs/blog.md](docs/blog.md) for adding a dated post, cover image, and standalone article page, and for rebuilding the bilingual benchmark article from Markdown. The homepage shows the latest two posts; `/blog/` lists all posts.
 
 ## GitHub stars
 

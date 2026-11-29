@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 390" width="100%" role="img" aria-label="Terminal-Bench 9-Step Admission &amp; 4-Agent QA Pipeline">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Inter', sans-serif; }
+    </style>
+  </defs>
+  <rect width="980" height="390" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="32" y="40" font-size="18" font-weight="700" fill="#0F172A">Terminal-Bench 9-Step Admission &amp; 4-Agent QA Pipeline</text>
+  <text x="32" y="62" font-size="13" fill="#64748B">Turning solvability, anti-cheating, and prompt clarity into automated merge gates</text>
+  <rect x="32" y="86" width="166" height="66" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="115.0" y="113" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">1. Proposal</text>
+  <text x="115.0" y="135" text-anchor="middle" font-size="11" fill="#475569">Discussions / Discord</text>
+  <line x1="200" y1="119.0" x2="217" y2="119.0" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="219" y="86" width="166" height="66" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="302.0" y="113" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">2. LLM Judge</text>
+  <text x="302.0" y="135" text-anchor="middle" font-size="11" fill="#475569">Pre-screen vs rubric</text>
+  <line x1="387" y1="119.0" x2="404" y2="119.0" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="406" y="86" width="166" height="66" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="489.0" y="113" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">3. Dual Review</text>
+  <text x="489.0" y="135" text-anchor="middle" font-size="11" fill="#475569">Domain → Senior</text>
+  <line x1="574" y1="119.0" x2="591" y2="119.0" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="593" y="86" width="166" height="66" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="676.0" y="113" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">4. Submit PR</text>
+  <text x="676.0" y="135" text-anchor="middle" font-size="11" fill="#475569">Harbor task format</text>
+  <line x1="761" y1="119.0" x2="778" y2="119.0" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="780" y="86" width="166" height="66" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="863.0" y="113" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">5. Static CI</text>
+  <text x="863.0" y="135" text-anchor="middle" font-size="11" fill="#475569">Canary, pinned deps, no leaks</text>
+  <path d="M 863.0 152 L 863.0 170 L 115 170 L 115 188" fill="none" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="32" y="192" width="166" height="162" rx="9" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="115" y="264" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">6. Agent Judge</text>
+  <text x="115" y="288" text-anchor="middle" font-size="11.5" fill="#1E40AF">Auto-review implementation</text>
+  <line x1="200" y1="273" x2="226" y2="273" stroke="#2563EB" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+  <rect x="230" y="192" width="516" height="162" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="488.0" y="217" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1D4ED8">7. Four-Agent Trial Gate (All 4 Must Pass)</text>
+  <rect x="244" y="232" width="238" height="52" rx="7" fill="#ECFDF5" stroke="#059669" stroke-width="1.2"/>
+  <text x="256" y="253" font-size="12.5" font-weight="700" fill="#0F172A">Oracle Agent</text>
+  <text x="256" y="272" font-size="11" fill="#475569">Must pass 100%</text>
+  <rect x="494" y="232" width="238" height="52" rx="7" fill="#F8FAFC" stroke="#475569" stroke-width="1.2"/>
+  <text x="506" y="253" font-size="12.5" font-weight="700" fill="#0F172A">No-op Agent</text>
+  <text x="506" y="272" font-size="11" fill="#475569">Must score 0%</text>
+  <rect x="244" y="294" width="238" height="52" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="256" y="315" font-size="12.5" font-weight="700" fill="#0F172A">Cheat Agent</text>
+  <text x="256" y="334" font-size="11" fill="#475569">Must find no shortcuts</text>
+  <rect x="494" y="294" width="238" height="52" rx="7" fill="#FFFBEB" stroke="#D97706" stroke-width="1.2"/>
+  <text x="506" y="315" font-size="12.5" font-weight="700" fill="#0F172A">Frontier Agent</text>
+  <text x="506" y="334" font-size="11" fill="#475569">Failures = skill gap, not broken env</text>
+  <line x1="748" y1="273" x2="770" y2="273" stroke="#059669" stroke-width="1.8" marker-end="url(#arrow-green)"/>
+  <rect x="774" y="192" width="172" height="70" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+  <text x="860.0" y="221" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065F46">8. Merge</text>
+  <text x="860.0" y="242" text-anchor="middle" font-size="11.5" fill="#047857">Enter main suite</text>
+  <line x1="860.0" y1="264" x2="860.0" y2="282" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="774" y="284" width="172" height="70" rx="9" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="860.0" y="313" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0F172A">9. Maintain</text>
+  <text x="860.0" y="334" text-anchor="middle" font-size="11" fill="#475569">Issue triage, fixes, versioned re-runs</text>
+</svg>

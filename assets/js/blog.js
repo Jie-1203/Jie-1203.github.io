@@ -43,6 +43,7 @@
     if (cover) {
       var image = document.createElement('img');
       image.className = 'blog-card-cover';
+      if (post.imageFit === 'contain') image.classList.add('blog-card-diagram');
       image.src = cover;
       image.alt = typeof post.imageAlt === 'string' ? post.imageAlt : '';
       image.loading = 'lazy';

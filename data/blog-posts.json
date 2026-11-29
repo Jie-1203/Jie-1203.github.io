@@ -1,5 +1,15 @@
 [
   {
+    "title": "什么样的 AI Benchmark，才会被前沿实验室真正信任？",
+    "date": "2026-11-29",
+    "lang": "zh-CN",
+    "url": "/blog/building-trusted-ai-benchmarks/",
+    "image": "/images/blog/building-trusted-ai-benchmarks/lifecycle-zh.svg",
+    "imageAlt": "Benchmark 全生命周期：七大阶段与双闭环",
+    "imageFit": "contain",
+    "excerpt": "拆解高信任度榜单的全生命周期、质检范式与常见避坑点"
+  },
+  {
     "title": "VLM 考古笔记：三篇早期思考",
     "date": "2025-10-14",
     "lang": "zh-CN",

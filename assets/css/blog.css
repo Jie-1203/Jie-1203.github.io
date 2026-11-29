@@ -121,3 +121,5 @@
 .reading-date { display: block; color: var(--text-muted); font-size: 0.83rem; }
 .blog-prose .reading-links p { margin: 10px 0 12px; color: var(--text-muted); font-size: 0.95rem; line-height: 1.8; }
 @media (max-width: 640px) { .reading-links a { padding: 16px 18px; } }
+
+.blog-card-cover.blog-card-diagram { object-fit: contain; padding: 8px; background: #ffffff; }

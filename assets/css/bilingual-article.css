@@ -1,0 +1,156 @@
+/* Bilingual article components use the homepage's palette and type scale. */
+.bilingual-article { min-width: 0; }
+.bilingual-article [data-article-language][hidden],
+.bilingual-article [data-language-switcher][hidden] { display: none; }
+
+.bilingual-article .blog-post-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-bottom: 22px;
+}
+
+.bilingual-article [data-language-switcher] {
+  display: inline-flex;
+  flex-shrink: 0;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-elev);
+}
+
+.bilingual-article [data-language-switcher] button {
+  min-width: 56px;
+  min-height: 36px;
+  padding: 6px 15px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  color: var(--text-muted);
+  background: transparent;
+  font: 600 0.88rem/1.5 'Lato', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.bilingual-article [data-language-switcher] button[aria-pressed="true"] {
+  color: var(--primary);
+  background: var(--bg);
+  border-color: var(--border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.bilingual-article [data-language-switcher] button:hover { color: var(--primary); }
+.bilingual-article [data-language-switcher] button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.bilingual-article .blog-post-subtitle {
+  margin: 0 0 18px;
+  color: var(--text-muted);
+  font-size: 1.04rem;
+  line-height: 1.75;
+}
+
+.bilingual-article .blog-post-header h1 { text-wrap: balance; }
+
+.bilingual-article .blog-prose h2,
+.bilingual-article .blog-prose h3 { scroll-margin-top: 88px; }
+
+.bilingual-article .blog-prose hr {
+  margin: 2.2em 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+}
+
+.bilingual-article figure.article-figure {
+  margin: 2em 0;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.bilingual-article .article-figure > a { display: block; }
+.bilingual-article .article-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.bilingual-article .article-figure figcaption {
+  margin-top: 10px;
+  color: #526071;
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+.bilingual-article .article-figure figcaption a { color: #0056b3; }
+.bilingual-article .article-figure figcaption a:hover { color: #b32424; }
+
+.bilingual-article .table-scroll {
+  width: 100%;
+  max-width: 100%;
+  margin: 1.6em 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.bilingual-article .table-scroll:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+.bilingual-article .table-scroll table {
+  width: 100%;
+  min-width: 740px;
+  margin: 0;
+  border-collapse: collapse;
+  color: var(--text);
+  font-size: 0.84rem;
+  line-height: 1.65;
+}
+.bilingual-article .table-scroll th,
+.bilingual-article .table-scroll td {
+  padding: 12px 14px;
+  vertical-align: top;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.bilingual-article .table-scroll th {
+  color: var(--text-strong);
+  background: var(--pill-bg);
+  font-weight: 700;
+}
+.bilingual-article .table-scroll th:first-child,
+.bilingual-article .table-scroll td:first-child { min-width: 108px; }
+.bilingual-article .table-scroll tbody tr:last-child td { border-bottom: 0; }
+
+.bilingual-article [data-language-status] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 640px) {
+  .bilingual-article .blog-post-toolbar { gap: 10px 16px; }
+  .bilingual-article .blog-post-subtitle { font-size: 0.96rem; }
+  .bilingual-article figure.article-figure { padding: 12px; margin: 1.6em 0; }
+  .bilingual-article .table-scroll th,
+  .bilingual-article .table-scroll td { padding: 10px 12px; }
+}
+
+.bilingual-article .blog-post-toolbar .blog-nav { margin: 0; padding: 0; }
+.bilingual-article .table-scroll tbody tr:last-child th { border-bottom: 0; }

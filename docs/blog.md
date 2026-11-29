@@ -46,3 +46,22 @@
 ## 当前封面来源
 
 VLM 合集的书架照片来自 [Unsplash](https://images.unsplash.com/photo-1507842217343-583bb7270b66)，按 [Unsplash License](https://unsplash.com/license) 使用。本站保存了一份裁剪和压缩后的副本，路径为 `images/blog/vlm-archaeology-library.jpg`。
+
+## 双语 Benchmark 文章
+
+文章路径：`/blog/building-trusted-ai-benchmarks/`。素材正文原样保存在该目录的 `content/zh.md` 和 `content/en.md`；12 张原始 SVG 保存在 `images/blog/building-trusted-ai-benchmarks/`。
+
+编辑 Markdown 后，用 Python 3.9 或更新版本重新生成静态 HTML 和列表条目：
+
+```bash
+python3 -m venv /tmp/homepage-blog-build
+/tmp/homepage-blog-build/bin/pip install -r scripts/requirements-blog.txt
+/tmp/homepage-blog-build/bin/python scripts/build_benchmark_blog.py
+/tmp/homepage-blog-build/bin/python scripts/build_benchmark_blog.py --check
+```
+
+此站点直接发布静态 HTML，没有 npm 构建或 TypeScript 检查。生成器检查双语 front matter、六组图片引用、表格和列表，`--check` 验证生成文件与源文件一致。生成后的文件随代码提交，GitHub Pages 无需安装 Python 依赖。
+
+语言切换优先采用 `?lang=zh` / `?lang=en`，无参数时读取 `localStorage` 的 `blog-language`，首次默认中文；非法参数回落中文。切换同步页面标题、摘要、正文、图表、语言标签和网址，不刷新页面。中英文内容均预先生成；禁用 JavaScript 时仍可阅读中文。
+
+图表保持完整宽高比，深色模式使用白色卡片背景；点击图表或「查看原图」可打开 SVG。对比表可在手机上独立横向滚动。首页缩略图使用 `imageFit: "contain"` 保证图表不裁切。
