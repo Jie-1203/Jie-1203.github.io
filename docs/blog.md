@@ -42,3 +42,7 @@
 在仓库目录执行 `python3 -m http.server 8123`，打开 `http://127.0.0.1:8123/`。检查主页卡片、`/blog/` 列表、卡片跳转和文章日期，并切换手机宽度与深色模式。确认后提交文章、封面和 JSON 到 `main`，GitHub Pages 会自动更新。
 
 没有文章时保持 `data/blog-posts.json` 为 `[]`。草稿暂不加入 JSON 即不会出现在列表中；但凡推送到此公开仓库的文件都可被访问，因此私人草稿应放在仓库之外。
+
+## 当前封面来源
+
+VLM 合集的书架照片来自 [Unsplash](https://images.unsplash.com/photo-1507842217343-583bb7270b66)，按 [Unsplash License](https://unsplash.com/license) 使用。本站保存了一份裁剪和压缩后的副本，路径为 `images/blog/vlm-archaeology-library.jpg`。

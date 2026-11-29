@@ -22,12 +22,30 @@
 </head>
 <body>
 
-  <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
-    <i class="fas fa-moon" aria-hidden="true"></i>
-    <i class="fas fa-sun" aria-hidden="true"></i>
-  </button>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-name" href="#top">Jie Huang</a>
+      <nav id="site-navigation" class="site-navigation" aria-label="Main navigation">
+        <a href="#news">News</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#talks">Talks</a>
+        <a href="#blog">Blog</a>
+        <a href="#services">Community</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+          <i class="fas fa-sun" aria-hidden="true"></i>
+        </button>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-controls="site-navigation" aria-expanded="false" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
-  <div class="container">
+  <div class="container" id="top">
 
     <!-- ============ Header ============ -->
     <header class="profile-header">
@@ -35,7 +53,7 @@
         <h1>Jie Huang<span class="name-zh" lang="zh-CN">黄洁</span></h1>
         <div class="role-title">
           <b>Incoming Ph.D. Student &middot; Fall 2027</b><br>
-          Member of <a href="https://github.com/PKU-VaLuE-Lab" target="_blank" rel="noopener"><b>PKU-VaLuE Lab</b></a> &middot; Advised by <a href="https://yiwuzhong.notion.site/homepage" target="_blank" rel="noopener">Prof. Yiwu Zhong</a>, PKU
+          Member of the <a href="https://github.com/PKU-VaLuE-Lab" target="_blank" rel="noopener"><b>PKU-VaLuE Lab</b></a> &middot; Advised by <a href="https://yiwuzhong.notion.site/homepage" target="_blank" rel="noopener">Prof. Yiwu Zhong</a>, PKU
         </div>
 
         <div class="contact-info">
@@ -58,23 +76,14 @@
       </div>
     </header>
 
-    <nav class="section-nav" aria-label="Homepage sections">
-      <a href="#news">News</a>
-      <a href="#experience">Experience</a>
-      <a href="#publications">Publications</a>
-      <a href="#talks">Talks</a>
-      <a href="#blog">Blog</a>
-      <a href="#services">Community</a>
-    </nav>
-
     <!-- ============ Biography ============ -->
     <section>
       <h2 id="biography" class="section-title">Biography</h2>
       <p>I am an incoming Ph.D. student at <strong>SJTU</strong> and <a href="https://www.bigai.ai/" target="_blank" rel="noopener"><strong>BIGAI</strong></a>, and a member of the <a href="https://github.com/PKU-VaLuE-Lab" target="_blank" rel="noopener"><strong>PKU-VaLuE Lab</strong></a>, advised by <a href="https://yiwuzhong.notion.site/homepage" target="_blank" rel="noopener">Prof. Yiwu Zhong</a> at PKU. My current research focuses on <strong>Embodied AI</strong>, <strong>Recursive Self-Improvement</strong>, and <strong>Agentic AI</strong>. Earlier, I also worked on diffusion models, remote-sensing image fusion, and psychology.</p>
 
-      <p>I am also a fourth-year undergraduate student in the <a href="https://www.yingcai.uestc.edu.cn/" target="_blank" rel="noopener">Yingcai Honor College</a> at <a href="https://www.uestc.edu.cn/" target="_blank" rel="noopener">UESTC</a> (2023&ndash;2027), majoring in Mathematics-Physics Fundamental Science. I am the <strong>founder of <a href="#services">UESTC AI Club</a></strong>.</p>
+      <p>I am also a fourth-year undergraduate student in the <a href="https://www.yingcai.uestc.edu.cn/" target="_blank" rel="noopener">Yingcai Honor College</a> at <a href="https://www.uestc.edu.cn/" target="_blank" rel="noopener">UESTC</a> (2023&ndash;2027), majoring in Mathematics-Physics Fundamental Science. I am the <strong>founder of the <a href="#services">UESTC AI Club</a></strong>.</p>
 
-      <p>👋 If you're interested in my research or just want to chat, feel free to reach out by <a href="mailto:jayhuang303hh@gmail.com">email</a> or <button type="button" class="wechat-btn" onclick="document.getElementById('wechat-modal').showModal()">WeChat</button>.</p>
+      <p>👋 If you're interested in my research or just want to chat, feel free to reach out via <a href="mailto:jayhuang303hh@gmail.com">email</a> or <button type="button" class="wechat-btn" onclick="document.getElementById('wechat-modal').showModal()">WeChat</button>.</p>
     </section>
 
     <!-- ============ News ============ -->
@@ -101,7 +110,7 @@
           </div>
           <div class="item-detail">
             <strong>PKU</strong>
-            <span class="line">Research Intern with <a href="https://yiwuzhong.notion.site/homepage" target="_blank" rel="noopener">Yiwu Zhong</a> &mdash; Multi-Modal LLMs.</span>
+            <span class="line">Research Intern with <a href="https://yiwuzhong.notion.site/homepage" target="_blank" rel="noopener">Yiwu Zhong</a></span>
           </div>
           <div class="item-date">09/2025 - Present</div>
         </li>
@@ -111,7 +120,7 @@
           </div>
           <div class="item-detail">
             <strong><a href="https://www.bigai.ai/" target="_blank" rel="noopener">BIGAI</a></strong>
-            <span class="line">Research Intern with <a href="https://yiwuzhong.notion.site/homepage" target="_blank" rel="noopener">Yiwu Zhong</a> &mdash; Agent Self-Evolution.</span>
+            <span class="line">Research Intern with <a href="https://yiwuzhong.notion.site/homepage" target="_blank" rel="noopener">Yiwu Zhong</a></span>
           </div>
           <div class="item-date">07/2026 - 08/2026</div>
         </li>
@@ -121,7 +130,7 @@
           </div>
           <div class="item-detail">
             <strong>UT Austin</strong>
-            <span class="line">Research Intern with <a href="https://www.cs.utexas.edu/~lqiang/" target="_blank" rel="noopener">Qiang Liu (刘强)</a> (co-author of <a href="https://arxiv.org/abs/2209.03003" target="_blank" rel="noopener">Rectified Flow</a> and <a href="https://arxiv.org/abs/2306.03310" target="_blank" rel="noopener">LIBERO</a>) &mdash; Diffusion Large Language Model.</span>
+            <span class="line">Research Intern with <a href="https://www.cs.utexas.edu/~lqiang/" target="_blank" rel="noopener">Qiang Liu</a> (co-author of <a href="https://arxiv.org/abs/2209.03003" target="_blank" rel="noopener">Rectified Flow</a> and <a href="https://arxiv.org/abs/2306.03310" target="_blank" rel="noopener">LIBERO</a>)</span>
           </div>
           <div class="item-date">03/2025 - 09/2025</div>
         </li>
@@ -131,7 +140,7 @@
           </div>
           <div class="item-detail">
             <strong>UESTC</strong>
-            <span class="line">Research Intern with <a href="https://liangjiandeng.github.io/" target="_blank" rel="noopener">Liangjian Deng</a> &mdash; Remote-Sensing Image Fusion.</span>
+            <span class="line">Research Intern with <a href="https://liangjiandeng.github.io/" target="_blank" rel="noopener">Liangjian Deng</a></span>
           </div>
           <div class="item-date">01/2024 - 03/2025</div>
         </li>
@@ -263,7 +272,7 @@
 
     <!-- ============ Services ============ -->
     <section>
-      <h2 id="services" class="section-title">Services</h2>
+      <h2 id="services" class="section-title">Community</h2>
       <ul class="item-list compact">
         <li class="item-row">
           <div class="item-detail">
@@ -294,6 +303,7 @@
 
   </div>
 
+  <script src="assets/js/navigation.js" defer></script>
   <script src="assets/js/blog.js" defer></script>
   <script src="assets/js/stars.js" defer></script>
   <script>
